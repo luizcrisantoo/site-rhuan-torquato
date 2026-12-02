@@ -1,0 +1,9 @@
+/* Paleta do Rhuan: grafite e madeira clara do consultório */
+:root {
+  --brand: #4a4a44; --brand-strong: #36362f; --brand-deep: #262620; --gold: #e9d3ad; --accent: #c09a5e; --wine: #181814; --wine-deep: #10100d;
+  --bg-1: #fafaf8; --bg-2: #f2f1ec; --bg-3: #e5e3da; --bg-4: #36362f; --bg-5: #2e2e28; --bg-6: #262620; --bg-7: #1a1a16;
+  --text: #22221e; --text-muted: #55554c; --text-on-dark: #fbf8f6; --text-on-dark-muted: #e3e1d6; --line: #e7e5dd;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
